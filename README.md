@@ -256,8 +256,25 @@ Authorization: FFAPI-xxxxxx
 
 ```json
 {
-  success: true,
-  sentAt: "2026-03-30T17:22:39.569Z",
-  message: "Gift sent successfully",
-};
+  "success": true,
+  "sentAt": "2026-03-30T17:22:39.569Z",
+  "message": "Gift sent successfully"
+}
+```
+
+### 10. `/grant-token`
+
+**Método:** `GET` <br>
+**Paramêtros:** `uid` e `password` <br>
+**Exemplo de resposta:**
+
+```json
+{
+  "success": true,
+  "token": "access_token...",
+  "open_id": "open_id...",
+  "refresh_token": "refresh_token...",
+  "platform": "PLATFORM_TYPE",
+  "expiry_time": 1000000000
+}
 ```
