@@ -278,3 +278,23 @@ Authorization: FFAPI-xxxxxx
   "expiry_time": 1000000000
 }
 ```
+### 11. `/check-airdrop`
+
+**Método:** `GET` <br>
+**Paramêtros:** `token` <br>
+**Exemplo de resposta:**
+
+```json
+{
+  "success": true,
+  "data": {
+    "airdropId": "641",
+    "createTime": 1780338585,
+    "endTime": 1780568585,
+    "name": "Special Airdrop 172",
+    "icon": "https://lh3.googleusercontent.com/jHnf_3-yMox_Tub_oLKQ7OuOi8Iahf1f4rdu-etZ2hmzUOekY84znct-c8hksxhD15PYNk4dMH2ZdVY3uxm7Gw",
+    "price": "R$ 0,90",
+    "expiresIn": "63h 28m 23s"
+  }
+}
+```
